@@ -23,7 +23,7 @@ A toolkit for reproducible literature landscapes: harvest paper metadata from ar
 **[Radar-Based Indoor Mapping for UAVs](https://kartikdangi1.github.io/Portfolio/projects/radar-indoor-mapping-uav/)**  
 Bachelor's thesis: a ROS 2 system that turns a Continental ARS548 4D radar into real-time indoor occupancy mapping for a UAV. No GPS, no camera, no LiDAR map. Radar Doppler, IMU and downward LiDAR are fused into dead-reckoning odometry at 50 Hz (1.9 % endpoint drift over 71 m in a room, 3.7 % over 331 m in a corridor) that feeds GICP SLAM with loop closure. A separate radar path builds a temporal Bayesian occupancy grid with a three-stage multipath filter removing over 95 % of spurious reflections. Under 22 % mean CPU and 100 MB RAM on the UAV's Jetson Orin NX.
 
-**[HIL-SERL Lite](https://kartikdangi1.github.io/Portfolio/projects/hil-serl-lite/)**  
+**[Xarmony](https://kartikdangi1.github.io/Portfolio/projects/hil-serl-lite/)**  
 From-scratch reimplementation of HIL-SERL (human-in-the-loop, sample-efficient robot RL): hand-written SAC in JAX/Flax, RLPD dual-buffer replay, HG-DAgger intervention routing, in MuJoCo. It grew into a research platform with YAML-declared tasks, a one-command demos-to-train-to-eval pipeline, and 20+ switchable RL methods, and it is the subject of my semester report: six robot arms behind one registry, a 7.74x faster flow-matching policy via consistency distillation, a training collapse (70 % to 0 % success) diagnosed and fixed with per-stage skill chaining, and 86.7 % success on a LIBERO benchmark task trained from scratch.
 
 **[Sinew](https://kartikdangi1.github.io/Portfolio/projects/sinew/)**  

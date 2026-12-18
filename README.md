@@ -17,6 +17,9 @@ Open to working-student roles alongside the TUM M.Sc.
 
 Much of this is university or institutional work, or in private repositories, so the project pages on the [portfolio](https://kartikdangi1.github.io/Portfolio/#projects) are the place to see it: demo videos, figures and how each pipeline works.
 
+**[Eidothea](https://github.com/Kartikdangi1/eidothea)** *(open source)*  
+A toolkit for reproducible literature landscapes: harvest paper metadata from arXiv, bioRxiv, OpenReview and Crossref, follow focused questions with named arXiv probes, tag every paper with a field taxonomy, and link papers, topics and citations into one NetworkX graph ranked by PageRank. Ships taxonomies and probe sets for nine fields, from robot learning, humanoids and legged running to neuroscience and uncertainty-aware ML; a 35,192-paper robotics sweep tagged with two taxonomies builds in about 90 s.
+
 **[Radar-Based Indoor Mapping for UAVs](https://kartikdangi1.github.io/Portfolio/projects/radar-indoor-mapping-uav/)**  
 Bachelor's thesis: a ROS 2 system that turns a Continental ARS548 4D radar into real-time indoor occupancy mapping for a UAV. No GPS, no camera, no LiDAR map. Radar Doppler, IMU and downward LiDAR are fused into dead-reckoning odometry at 50 Hz (1.9 % endpoint drift over 71 m in a room, 3.7 % over 331 m in a corridor) that feeds GICP SLAM with loop closure. A separate radar path builds a temporal Bayesian occupancy grid with a three-stage multipath filter removing over 95 % of spurious reflections. Under 22 % mean CPU and 100 MB RAM on the UAV's Jetson Orin NX.
 
